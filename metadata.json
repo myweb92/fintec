@@ -1,0 +1,8 @@
+{
+  "name": "FinTec.Space",
+  "description": "A modern FinTech hub for news, tool reviews, guides, and free calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
